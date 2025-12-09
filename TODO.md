@@ -1,0 +1,7 @@
+- [x] Update index.html: Change title, logo, hero text, footer to "Restaurant Amin"
+- [x] Update about.html: Change title, logo, hero, story text to "Restaurant Amin", update footer
+- [x] Update menu.html: Change title, logo, hero, footer to "Restaurant Amin"
+- [x] Update contact.html: Change title, logo, hero, footer, email to "Restaurant Amin"
+- [x] Update gallery.html: Change title, logo, hero text, footer to "Restaurant Amin"
+- [x] Update reservations.html: Change title, logo, hero, footer to "Restaurant Amin"
+- [x] Verify changes by opening index.html in browser
